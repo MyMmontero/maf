@@ -1,0 +1,9 @@
+* text=auto
+*.html text
+*.css text
+*.js text
+docs/ linguist-documentation
+docs/** linguist-generated
+index.tsx linguist-documentation
+App.tsx linguist-documentation
+*.tsx linguist-documentation
